@@ -1,8 +1,8 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<h1 align="left">Hello 👋</h1>
 
 ###
 
-<p align="left">Hi, I’m Remilekun 👋<br>A Frontend Software Engineer passionate about building fast, user-friendly web experiences.</p>
+<p align="left">I’m Remilekun <br>A Frontend Software Engineer passionate about building fast, user-friendly web experiences.</p>
 
 ###
 
@@ -12,9 +12,6 @@
   </a>
   <a href="https://x.com/renod01" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="atandaremilekun@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
   </a>
 </div>
 
@@ -65,13 +62,5 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
 </div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/remilekun-hub/remilekun-hub/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/remilekun-hub/remilekun-hub/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/remilekun-hub/remilekun-hub/output/pacman-contribution-graph.svg">
-</picture>
 
 ###
